@@ -1,1 +1,1 @@
-Welcome to the Password-Genrate-and-save-into-SQL wiki!
+Welcome to the Password-Generate-and-save-into-SQL wiki!
